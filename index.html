@@ -144,6 +144,17 @@ section.block{padding:84px 0}
 .rev .av{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;display:grid;place-items:center}
 @media (max-width:900px){.revs{grid-template-columns:1fr}}
 
+.regions{padding:10px 0 20px}
+.reg{display:flex;align-items:center;gap:22px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+.reg-t{font-weight:700;color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.reg ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;font-family:var(--display);font-weight:700;font-size:19px}
+.reg li b{font-weight:400;margin-right:8px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.why div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.why h3{font-family:var(--body);font-size:16px;letter-spacing:0;margin-bottom:6px}
+.why p{color:var(--muted);font-size:14.5px}
+@media (max-width:900px){.why{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.why{grid-template-columns:1fr}}
 /* faq */
 .faq{max-width:820px}
 .faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:4px 22px;margin-bottom:12px}
@@ -229,9 +240,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="reveal">
-      <div class="eyebrow">Freelance design &amp; web studio</div>
+      <div class="eyebrow">Design &amp; web studio for clients worldwide</div>
       <h1>Websites, UI and slides, <em>done for you.</em></h1>
-      <p class="lead">Pick a service, choose a package and order in one tap. Your order lands straight in my WhatsApp, and we get started right away.</p>
+      <p class="lead">Helping small businesses in North America, Europe, Australia, Africa and South America look professional online. Pick a package, order in one tap, and your order lands straight in my WhatsApp.</p>
       <form class="search" id="search" role="search">
         <input type="search" id="q" placeholder="What do you need? e.g. website, Figma, PowerPoint" aria-label="Search services">
         <button type="submit">Search</button>
@@ -239,21 +250,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="trust">
         <span><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.5 6 .7-4.5 4.1 1.2 5.9L10 14.8l-5.3 2.9 1.2-5.9L1.4 7.7l6-.7z"/></svg>5.0 on Fiverr</span>
         <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10l4 4 8-8"/></svg>Fiverr Level 1 Seller</span>
-        <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10l4 4 8-8"/></svg>One-time or monthly</span>
+        <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10l4 4 8-8"/></svg>Prices in USD</span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10l4 4 8-8"/></svg>One-time or monthly</span>
       </div>
     </div>
     <div class="hero-card reveal" aria-hidden="true">
       <div class="mini">
         <div class="m1">WordPress websites<small>from $80</small></div>
-        <div class="m2">App &amp; web UI<small>from $40</small></div>
+        <div class="m2">App &amp; web UI<small>from $35</small></div>
         <div class="m3">PDF → PowerPoint<small>from $20</small></div>
-        <div class="m4">PDF → Figma<small>from $25</small></div>
+        <div class="m4">PDF → Figma<small>from $20</small></div>
         <div class="wide">Social media management<small style="color:#c9c6d3">LinkedIn · TikTok · Instagram · Facebook · Website</small></div>
       </div>
       <div class="badge-float"><span class="dot"></span>Orders go straight to WhatsApp</div>
     </div>
   </div>
 </header>
+
+<section class="regions" aria-label="Where I work">
+  <div class="wrap">
+    <div class="reg reveal">
+      <p class="reg-t">Working with clients across</p>
+      <ul>
+        <li><b>🌎</b>North America</li>
+        <li><b>🌍</b>Europe</li>
+        <li><b>🌏</b>Australia</li>
+        <li><b>🌍</b>Africa</li>
+        <li><b>🌎</b>South America</li>
+      </ul>
+    </div>
+    <div class="why">
+      <div class="reveal"><h3>Your time zone, not mine</h3><p>Flexible hours that overlap with your day, and quick replies on WhatsApp.</p></div>
+      <div class="reveal"><h3>Fair, fixed USD prices</h3><p>Clear packages with no hidden fees. You know the price before you order.</p></div>
+      <div class="reveal"><h3>Overnight progress</h3><p>Send a brief in your evening and wake up to progress or a finished file.</p></div>
+      <div class="reveal"><h3>Built for small businesses</h3><p>Contractors, clinics, coaches, startups and agencies who need it done right.</p></div>
+    </div>
+  </div>
+</section>
 
 <section class="block" id="services" style="padding-top:40px">
   <div class="wrap">
@@ -342,11 +374,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="sec-head reveal"><div><div class="eyebrow">FAQ</div><h2>Good to know</h2></div></div>
     <div class="faq">
       <details class="reveal"><summary>How does ordering work?</summary><p>Choose a service and package, then tap Order Now. WhatsApp opens with your order already typed. Send it along with your files or a short brief, and I'll confirm the details before starting.</p></details>
-      <details class="reveal"><summary>How do I pay?</summary><p>We agree on the final price and a payment method that works for you on WhatsApp before any work begins. If you prefer to order through Fiverr, you can do that too.</p></details>
+      <details class="reveal"><summary>How do I pay?</summary><p>All prices are in US dollars. We agree on the final price and an international payment method that works for you on WhatsApp before any work begins. If you prefer the protection of a marketplace, you can also order the same service through Fiverr.</p></details>
       <details class="reveal"><summary>Do you work one-time or monthly?</summary><p>Both. Most design and website jobs are one-time projects. Social media management and website upkeep are usually monthly, and you can stop any time.</p></details>
       <details class="reveal"><summary>What if I need changes?</summary><p>Every package includes revisions, and the number is listed in each package. Small fixes after delivery are always welcome.</p></details>
       <details class="reveal"><summary>My project doesn't fit a package. What now?</summary><p>No problem. Message me on WhatsApp with what you need and I'll send you a custom quote.</p></details>
-      <details class="reveal"><summary>Which time zones do you work with?</summary><p>I'm based in Dhaka, Bangladesh, and work with clients in the US, Canada, Europe and Australia. I reply quickly and plan deliveries around your schedule.</p></details>
+      <details class="reveal"><summary>Which time zones do you work with?</summary><p>I work with clients across North America, Europe, Australia, Africa and South America. I keep flexible hours so we overlap with your working day, reply quickly on WhatsApp, and often deliver while you sleep, so work is ready when you start your morning.</p></details>
     </div>
   </div>
 </section>
@@ -406,27 +438,27 @@ var SERVICES=[
  {id:"ui",cat:"design",tone:"t2",title:"I will design or clone your app and website UI in Figma",short:"App & web UI design / clone",sub:"New app and website screens, or a clean recreation of a UI you already like, ready for your developer.",rating:"5.0",
   rows:["Screens","Revisions","Figma source file","Components & auto layout","Mobile + desktop versions","Clickable prototype"],
   pk:[
-   {name:"Quick Screens",price:40,days:2,rev:2,desc:"Up to 3 screens designed or cloned in Figma",v:[3,2,Y,N,N,N]},
-   {name:"Full Flow",price:100,days:4,rev:3,desc:"Up to 8 screens with reusable components and auto layout",v:[8,3,Y,Y,N,N]},
-   {name:"Complete Product UI",price:200,days:7,rev:5,desc:"Up to 15 screens, mobile and desktop, with a clickable prototype",v:[15,5,Y,Y,Y,Y]}]},
+   {name:"Quick Screens",price:35,days:2,rev:2,desc:"Up to 3 screens designed or cloned in Figma",v:[3,2,Y,N,N,N]},
+   {name:"Full Flow",price:80,days:4,rev:3,desc:"Up to 8 screens with reusable components and auto layout",v:[8,3,Y,Y,N,N]},
+   {name:"Complete Product UI",price:160,days:7,rev:5,desc:"Up to 15 screens, mobile and desktop, with a clickable prototype",v:[15,5,Y,Y,Y,Y]}]},
  {id:"ppt",cat:"slides",tone:"t3",title:"I will convert your PDF or Figma design into a fully editable PowerPoint",short:"PDF / Figma → editable PowerPoint",sub:"Every slide rebuilt by hand, so all text, shapes, icons and charts stay editable. No flat images.",rating:"5.0",
   rows:["Slides","Revisions","Editable text & shapes","Editable charts & icons","Master slides","Animations"],
   pk:[
    {name:"Quick Deck",price:20,days:1,rev:2,desc:"Up to 5 slides rebuilt with editable text and shapes",v:[5,2,Y,N,N,N]},
-   {name:"Business Deck",price:50,days:2,rev:3,desc:"Up to 15 slides with editable charts, icons and master slides",v:[15,3,Y,Y,Y,N]},
-   {name:"Full Presentation",price:100,days:4,rev:5,desc:"Up to 30 slides, fully editable, with master slides and animations",v:[30,5,Y,Y,Y,Y]}]},
+   {name:"Business Deck",price:45,days:2,rev:3,desc:"Up to 15 slides with editable charts, icons and master slides",v:[15,3,Y,Y,Y,N]},
+   {name:"Full Presentation",price:90,days:4,rev:5,desc:"Up to 30 slides, fully editable, with master slides and animations",v:[30,5,Y,Y,Y,Y]}]},
  {id:"figma",cat:"design",tone:"t4",title:"I will convert your PDF, image or screenshot into an editable Figma file",short:"PDF / screenshot → editable Figma",sub:"UI screens, dashboards, Canva files or AI designs recreated in Figma with clean, named layers.",rating:"5.0",
   rows:["Screens / pages","Revisions","Named layers","Auto layout & components","Text & color styles","12-hour rush available"],
   pk:[
-   {name:"Quick Convert",price:25,days:1,rev:2,desc:"Up to 2 screens recreated with named layers",v:[2,2,Y,N,N,N]},
-   {name:"Multi-Screen",price:60,days:2,rev:3,desc:"Up to 5 screens with auto layout and components",v:[5,3,Y,Y,N,N]},
-   {name:"Dev-Ready Design",price:120,days:3,rev:5,desc:"Up to 10 screens with components, text and color styles",v:[10,5,Y,Y,Y,Y]}]},
+   {name:"Quick Convert",price:20,days:1,rev:2,desc:"Up to 2 screens recreated with named layers",v:[2,2,Y,N,N,N]},
+   {name:"Multi-Screen",price:50,days:2,rev:3,desc:"Up to 5 screens with auto layout and components",v:[5,3,Y,Y,N,N]},
+   {name:"Dev-Ready Design",price:100,days:3,rev:5,desc:"Up to 10 screens with components, text and color styles",v:[10,5,Y,Y,Y,Y]}]},
  {id:"social",cat:"social",tone:"t5",title:"I will manage and post on your business social media every month",short:"Social media management",sub:"You send the videos, photos and updates. I post them consistently and keep your brand voice the same everywhere.",rating:"New",monthly:true,
   rows:["Platforms","Posts per month","Captions & posting","Hashtags & best-time scheduling","Website updates","Monthly report"],
   pk:[
-   {name:"Starter",price:80,days:"Monthly",rev:"Ongoing",desc:"2 platforms of your choice, 12 posts a month",v:[2,12,Y,N,N,N]},
-   {name:"Growth",price:150,days:"Monthly",rev:"Ongoing",desc:"4 platforms: LinkedIn, TikTok, Instagram, Facebook. 20 posts a month",v:[4,20,Y,Y,N,N]},
-   {name:"Full Presence",price:250,days:"Monthly",rev:"Ongoing",desc:"All 4 platforms plus your website, 30 posts a month and a monthly report",v:[ "4 + website",30,Y,Y,Y,Y]}]}
+   {name:"Starter",price:99,days:"Monthly",rev:"Ongoing",desc:"2 platforms of your choice, 12 posts a month",v:[2,12,Y,N,N,N]},
+   {name:"Growth",price:179,days:"Monthly",rev:"Ongoing",desc:"4 platforms: LinkedIn, TikTok, Instagram, Facebook. 20 posts a month",v:[4,20,Y,Y,N,N]},
+   {name:"Full Presence",price:299,days:"Monthly",rev:"Ongoing",desc:"All 4 platforms plus your website, 30 posts a month and a monthly report",v:[ "4 + website",30,Y,Y,Y,Y]}]}
 ];
 var THUMBS={
  wordpress:'<svg viewBox="0 0 240 150" fill="none"><rect x="10" y="8" width="220" height="134" rx="10" fill="#fff"/><rect x="10" y="8" width="220" height="20" rx="10" fill="#16151a"/><circle cx="24" cy="18" r="3" fill="#ff5a36"/><circle cx="34" cy="18" r="3" fill="#ffb21e"/><circle cx="44" cy="18" r="3" fill="#25d366"/><rect x="24" y="42" width="96" height="12" rx="4" fill="#16151a"/><rect x="24" y="60" width="80" height="7" rx="3" fill="#d8d3ca"/><rect x="24" y="72" width="70" height="7" rx="3" fill="#d8d3ca"/><rect x="24" y="90" width="52" height="16" rx="8" fill="#ff5a36"/><rect x="136" y="40" width="80" height="66" rx="8" fill="#ffd8cc"/><rect x="24" y="116" width="58" height="16" rx="5" fill="#f2efe8"/><rect x="90" y="116" width="58" height="16" rx="5" fill="#f2efe8"/><rect x="156" y="116" width="58" height="16" rx="5" fill="#f2efe8"/></svg>',
